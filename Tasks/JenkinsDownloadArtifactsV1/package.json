@@ -26,7 +26,7 @@
     "fs-extra": "5.0.0",
     "handlebars": "^4.7.9",
     "moment": "^2.29.4",
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.3"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
