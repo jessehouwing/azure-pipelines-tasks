@@ -15,12 +15,12 @@
     "azure-pipelines-tasks-artifacts-common": "^2.273.0",
     "azure-pipelines-tasks-docker-common": "^2.268.0",
     "azure-pipelines-tasks-utility-common": "^3.270.0",
-    "minimatch": "3.1.5"
+    "minimatch": "11.0.10"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "minimatch": "3.1.5"
+    "minimatch": "11.0.10"
   }
 }
